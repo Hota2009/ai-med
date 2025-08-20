@@ -1,0 +1,13 @@
+[
+    {
+        "date": "2025-08-20",
+        "weight": 70.5,
+        "height": 175,
+        "mood": "good",
+        "notes": "Test record - feeling good today",
+        "symptoms": [
+            "headache"
+        ],
+        "medication_taken": true
+    }
+]
